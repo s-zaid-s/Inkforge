@@ -1,0 +1,16 @@
+{
+  "name": "@inkforge/client",
+  "version": "0.2.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@inkforge/core": "*",
+    "@inkforge/ports": "*",
+    "@inkforge/vcs-engine": "*",
+    "@inkforge/canon-engine": "*",
+    "@inkforge/storage-offline": "*",
+    "@inkforge/story-services": "*"
+  },
+  "scripts": { "build": "tsc -b" }
+}

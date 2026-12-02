@@ -1,0 +1,16 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/ports" },
+    { "path": "packages/vcs-engine" },
+    { "path": "packages/canon-engine" },
+    { "path": "packages/review-engine" },
+    { "path": "packages/publisher-engine" },
+    { "path": "packages/storage-offline" },
+    { "path": "packages/story-services" },
+    { "path": "packages/client" },
+    { "path": "apps/inkforge-api" },
+    { "path": "apps/story-simulator" }
+  ]
+}

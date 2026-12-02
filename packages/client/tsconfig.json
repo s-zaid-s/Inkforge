@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "rootDir": "src", "outDir": "dist" },
+  "references": [
+    { "path": "../core" },
+    { "path": "../ports" },
+    { "path": "../vcs-engine" },
+    { "path": "../canon-engine" },
+    { "path": "../storage-offline" },
+    { "path": "../story-services" }
+  ],
+  "include": ["src"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@inkforge/story-simulator",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@inkforge/core": "*",
+    "@inkforge/ports": "*",
+    "@inkforge/storage-offline": "*",
+    "@inkforge/client": "*"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "start": "node --experimental-strip-types src/simulator.ts"
+  }
+}

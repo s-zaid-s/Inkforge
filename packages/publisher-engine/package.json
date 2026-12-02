@@ -1,0 +1,13 @@
+{
+  "name": "@inkforge/publisher-engine",
+  "version": "0.2.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "dependencies": {
+    "@inkforge/core": "*",
+    "@inkforge/ports": "*",
+    "@inkforge/canon-engine": "*"
+  },
+  "scripts": { "build": "tsc -b" }
+}

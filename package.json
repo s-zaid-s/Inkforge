@@ -1,0 +1,24 @@
+{
+  "name": "inkforge-monorepo",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Backend TypeScript monorepo for InkForge — collaborative version-controlled storytelling, plot proposals, canon continuity CI, and offline multi-author simulation.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev:api": "npm run dev --workspace=@inkforge/api",
+    "sim:novel": "npm run start --workspace=@inkforge/story-simulator",
+    "lint": "eslint packages apps --ext .ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
